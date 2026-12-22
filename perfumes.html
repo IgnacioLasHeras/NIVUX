@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivux | Extractos de Perfume de Alta Fijación (60 ml)</title>
+  <meta name="description" content="Extractos de perfume de alta fijación (60 ml) inspirados en fragancias de diseñador, nicho y perfumería árabe. Duración de 6 a 8 horas. Envíos a todo el país." />
+
+  <!-- Tipografías editoriales: Playfair Display (títulos) + Inter (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3D169',
+              dark: '#9E7D20',
+            },
+            obsidian: '#0A0A0C',
+            charcoal: '#141418',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 35px -5px rgba(212, 175, 55, 0.28)',
+            'gold-sm': '0 4px 20px -2px rgba(212, 175, 55, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Fondo editorial negro con vetas sutiles de mármol oscuro */
+    body {
+      background-color: #08080a;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.14), transparent 60%),
+        radial-gradient(circle at 15% 35%, rgba(243, 209, 105, 0.05), transparent 40%),
+        radial-gradient(circle at 85% 70%, rgba(212, 175, 55, 0.06), transparent 45%),
+        linear-gradient(125deg, rgba(255,255,255,0.025) 0%, transparent 28%, rgba(212,175,55,0.03) 48%, transparent 72%, rgba(255,255,255,0.015) 100%);
+      background-attachment: fixed;
+      color: #f5f5f4;
+    }
+
+    /* Texto con degradado dorado metálico */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #F3D169 0%, #D4AF37 50%, #B88E28 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Botón dorado premium */
+    .btn-gold {
+      background: linear-gradient(135deg, #F3D169 0%, #D4AF37 55%, #C0972C 100%);
+      color: #0A0A0C;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px -6px rgba(212, 175, 55, 0.45);
+      filter: brightness(1.06);
+    }
+
+    /* Tarjeta con borde sutil dorado y efecto glassmorphism */
+    .luxury-card {
+      background: linear-gradient(160deg, rgba(24, 24, 30, 0.9) 0%, rgba(12, 12, 15, 0.95) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    /* Animaciones suaves al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Acordeón FAQ suave */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, opacity 0.35s ease;
+      opacity: 0;
+    }
+    .faq-item.open .faq-content {
+      max-height: 260px;
+      opacity: 1;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+    .faq-icon {
+      transition: transform 0.3s ease;
+    }
+
+    /* Animación flotante sutil para el frasco */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-gold/30 selection:text-gold-light">
+
+  <!-- Barra superior de anuncio -->
+  <div class="w-full bg-gradient-to-r from-[#1a1508] via-[#2b220a] to-[#1a1508] border-b border-gold/25 py-2 px-4 text-center">
+    <p class="text-xs sm:text-sm tracking-wide text-gold-light font-medium">
+      ✨ Promo lanzamiento: <span class="font-bold text-white">2x $36.000 + ENVÍO GRATIS</span> a todo el país
+    </p>
+  </div>
+
+  <!-- Navegación minimalista -->
+  <header class="sticky top-0 z-40 bg-obsidian/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-lg bg-black border border-gold/50 flex items-center justify-center p-1.5 group-hover:border-gold-light transition-colors shadow-gold-sm">
+          <svg viewBox="0 0 100 100" class="w-full h-full" aria-hidden="true">
+            <polygon points="50,4 92,27 92,73 50,96 8,73 8,27" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="miter"/>
+            <path d="M31 66 V34 L69 66 V34" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <span class="block font-serif text-lg sm:text-xl tracking-wider text-gold-gradient font-semibold">NIVUX</span>
+          <span class="block text-[10px] uppercase tracking-[0.22em] text-stone-400">Extractos de Perfume</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-stone-300">
+        <a href="#beneficios" class="hover:text-gold-light transition-colors">Beneficios</a>
+        <a href="#catalogo" class="hover:text-gold-light transition-colors">Catálogo (14)</a>
+        <a href="#ofertas" class="hover:text-gold-light transition-colors">Ofertas</a>
+        <a href="#confianza" class="hover:text-gold-light transition-colors">Envíos</a>
+        <a href="#faq" class="hover:text-gold-light transition-colors">Preguntas</a>
+      </nav>
+
+      <a href="#ofertas" class="btn-gold px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide">
+        Ver Ofertas
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Columna de texto -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold/35 bg-gold/10 text-gold-light text-xs font-medium tracking-widest uppercase mb-6">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold-light"></span>
+              Alta fijación · 60 ml
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] tracking-tight text-white mb-6">
+              ¿Cansado de pagar <span class="text-gold-gradient italic">+150 USD</span> por un perfume?
+            </h1>
+
+            <p class="text-base sm:text-lg text-stone-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              <strong class="text-white font-semibold">Extractos de Perfume de Alta Fijación (60 ml)</strong> — Inspirados en fragancias reconocidas de diseñador, nicho y perfumería árabe. Misma presencia, proyección envolvente y una duración aproximada de <span class="text-gold-light font-medium">6 a 8 horas</span>.
+            </p>
+
+            <!-- Botones principales -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="#ofertas" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-full text-sm sm:text-base font-bold tracking-wide text-center shadow-gold-glow">
+                Ver Ofertas
+              </a>
+              <button type="button" onclick="openOrderModal('Consulta general por Extractos 60 ml', 'Quiero consultar el catálogo de fragancias disponibles y la promo 2x $36.000.')" class="w-full sm:w-auto px-8 py-4 rounded-full text-sm sm:text-base font-semibold text-gold-light border border-gold/45 bg-white/[0.02] hover:bg-gold/10 hover:border-gold-light transition-all flex items-center justify-center gap-2.5">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.67-1.42 1.28-1.95 1.36-.5.08-1.13.11-1.82-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.65.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/>
+                </svg>
+                Pedir por WhatsApp
+              </button>
+            </div>
+
+            <!-- Micro indicadores de confianza -->
+            <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs text-stone-400">
+              <span class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Envíos a todo el país
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Atención personalizada
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                60 ml alta concentración
+              </span>
+            </div>
+          </div>
+
+          <!-- Columna visual: Composición editorial en SVG del frasco + estuche SCANDAL -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-sm sm:max-w-md aspect-[4/5] rounded-3xl luxury-card p-6 sm:p-8 flex flex-col justify-between overflow-hidden shadow-gold-glow">
+              <!-- Halo de luz dorada -->
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(243,209,105,0.22),transparent_62%)] pointer-events-none"></div>
+
+              <!-- Esquinas ornamentales -->
+              <div class="relative z-10 flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-gold-light/90">
+                <span>Edición Destacada</span>
+                <span class="px-2.5 py-1 rounded-full border border-gold/40 bg-black/40">60 ML</span>
+              </div>
+
+              <!-- Ilustración vectorial elegante del frasco de vidrio y estuche negro -->
+              <div class="relative z-10 flex-1 flex items-center justify-center animate-float my-4">
+                <svg viewBox="0 0 360 320" class="w-full h-auto drop-shadow-[0_24px_35px_rgba(0,0,0,0.85)]" role="img" aria-label="Frasco de vidrio de Extracto de Perfume 60 ml junto a su estuche inspirado en SCANDAL Masculino">
+                  <defs>
+                    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#f7f4eb" stop-opacity="0.72"/>
+                      <stop offset="35%" stop-color="#d4af37" stop-opacity="0.22"/>
+                      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.12"/>
+                      <stop offset="100%" stop-color="#b88e28" stop-opacity="0.38"/>
+                    </linearGradient>
+                    <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#f3d169" stop-opacity="0.52"/>
+                      <stop offset="100%" stop-color="#8c6b17" stop-opacity="0.72"/>
+                    </linearGradient>
+                    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#2c2c31"/>
+                      <stop offset="30%" stop-color="#e5e5e7"/>
+                      <stop offset="55%" stop-color="#6e6e77"/>
+                      <stop offset="80%" stop-color="#d4d4d8"/>
+                      <stop offset="100%" stop-color="#1d1d22"/>
+                    </linearGradient>
+                    <linearGradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1e1e24"/>
+                      <stop offset="100%" stop-color="#0b0b0e"/>
+                    </linearGradient>
+                    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#F3D169"/>
+                      <stop offset="100%" stop-color="#A67F1E"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Sombra en la base -->
+                  <ellipse cx="180" cy="278" rx="145" ry="18" fill="#000000" opacity="0.75"/>
+
+                  <!-- Estuche negro (SCANDAL Masculino 60 ml) -->
+                  <g transform="translate(198, 42) rotate(-5)">
+                    <polygon points="0,12 18,0 116,0 116,220 98,232 0,232" fill="#0e0e12" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1"/>
+                    <rect x="0" y="12" width="98" height="220" rx="3" fill="url(#boxGrad)" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2"/>
+                    <!-- Marco superior decorativo en caja -->
+                    <rect x="14" y="28" width="70" height="72" rx="4" fill="#141722" stroke="url(#goldTrim)" stroke-width="1"/>
+                    <!-- Corona minimalista dorada -->
+                    <path d="M36 50 L41 38 L49 46 L57 38 L62 50 Z" fill="url(#goldTrim)"/>
+                    <rect x="35" y="52" width="28" height="3" rx="1.5" fill="url(#goldTrim)"/>
+                    <!-- Etiqueta mini -->
+                    <rect x="27" y="64" width="44" height="26" rx="2" fill="#1c2233" stroke="#D4AF37" stroke-width="0.8"/>
+                    <text x="49" y="80" text-anchor="middle" fill="#F3D169" font-family="Inter, sans-serif" font-size="6.5" font-weight="700" letter-spacing="0.8">SCANDAL</text>
+                    <!-- Textos del estuche -->
+                    <text x="49" y="138" text-anchor="middle" fill="#a8a29e" font-family="Inter, sans-serif" font-size="8" letter-spacing="0.4">Inspirado en:</text>
+                    <text x="49" y="158" text-anchor="middle" fill="#F3D169" font-family="Playfair Display, serif" font-size="14" font-weight="700" letter-spacing="1.2">SCANDAL</text>
+                    <text x="49" y="176" text-anchor="middle" fill="#e7e5e4" font-family="Inter, sans-serif" font-size="9" font-weight="500">Masculino</text>
+                    <line x1="28" y1="192" x2="70" y2="192" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="0.8"/>
+                    <text x="49" y="212" text-anchor="middle" fill="#d6d3d1" font-family="Inter, sans-serif" font-size="9" letter-spacing="1">60 ml</text>
+                  </g>
+
+                  <!-- Frasco de vidrio minimalista -->
+                  <g transform="translate(36, 98)">
+                    <!-- Tapa metálica -->
+                    <rect x="70" y="0" width="52" height="38" rx="4" fill="url(#capGrad)" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.8"/>
+                    <rect x="66" y="34" width="60" height="10" rx="2" fill="url(#capGrad)"/>
+                    <!-- Cuello -->
+                    <rect x="79" y="44" width="34" height="14" fill="#d4af37" fill-opacity="0.25" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.8"/>
+                    <!-- Cuerpo de vidrio -->
+                    <rect x="10" y="58" width="172" height="110" rx="10" fill="url(#glassGrad)" stroke="#f5e6b3" stroke-opacity="0.65" stroke-width="1.5"/>
+                    <!-- Líquido dorado interior -->
+                    <rect x="18" y="80" width="156" height="80" rx="6" fill="url(#liquidGrad)"/>
+                    <!-- Tubo atomizador -->
+                    <line x1="96" y1="58" x2="96" y2="158" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.6"/>
+                    <!-- Reflejos de vidrio -->
+                    <rect x="20" y="64" width="10" height="94" rx="4" fill="#ffffff" fill-opacity="0.35"/>
+                    <line x1="164" y1="68" x2="164" y2="154" stroke="#ffffff" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+                    <!-- Base negra elegante -->
+                    <rect x="6" y="150" width="180" height="32" rx="6" fill="#0d0d10" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1.2"/>
+                    <rect x="18" y="156" width="156" height="2" rx="1" fill="url(#goldTrim)" opacity="0.6"/>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Pie de la tarjeta de producto -->
+              <div class="relative z-10 pt-4 border-t border-gold/20 flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs text-stone-400">Ejemplo de catálogo</p>
+                  <p class="font-serif text-lg text-white font-semibold">Inspirado en <span class="text-gold-light">SCANDAL</span></p>
+                </div>
+                <div class="text-right">
+                  <p class="text-[11px] uppercase tracking-wider text-stone-400">Desde</p>
+                  <p class="font-serif text-xl font-bold text-gold-gradient">$19.000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECCIÓN DE BENEFICIOS -->
+    <section id="beneficios" class="py-16 sm:py-24 border-t border-white/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-semibold">¿Por qué elegirnos?</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+            Lujo accesible, <span class="text-gold-gradient italic">sin resignar fijación</span>
+          </h2>
+          <p class="text-stone-400 text-sm sm:text-base">
+            Trabajamos extractos de perfume cuidadosamente formulados para que disfrutes aromas icónicos todo el día.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Beneficio 1 -->
+          <div class="luxury-card rounded-2xl p-7 sm:p-8 reveal hover:border-gold/50 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold-light mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 3"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-white mb-3">Alta fijación y proyección</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">
+              Muy buena proyección y una <span class="text-gold-light font-medium">duración aproximada de 6 a 8 horas</span> en piel, ideal para acompañarte desde la mañana hasta la noche.
+            </p>
+          </div>
+
+          <!-- Beneficio 2 -->
+          <div class="luxury-card rounded-2xl p-7 sm:p-8 reveal hover:border-gold/50 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold-light mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 3h12l4 6-10 12L2 9l4-6z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2 9h20"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-white mb-3">Diseñador, nicho y árabe</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">
+              Inspirados en las fragancias más reconocidas de <span class="text-gold-light font-medium">diseñador, casas nicho y perfumería árabe</span>, tanto masculinas como femeninas y unisex.
+            </p>
+          </div>
+
+          <!-- Beneficio 3 -->
+          <div class="luxury-card rounded-2xl p-7 sm:p-8 reveal hover:border-gold/50 transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold-light mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6v3H9z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 9a2 2 0 012-2h6a2 2 0 012 2v10a2 2 0 01-2 2H9a2 2 0 01-2-2V9z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-white mb-3">Presentación de 60 ml</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">
+              Frasco de vidrio con atomizador fino y estuche rígido negro. El tamaño ideal para <span class="text-gold-light font-medium">regalar o llevar siempre</span> con vos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.5 CATÁLOGO INTERACTIVO DE 14 AROMAS -->
+    <section id="catalogo" class="py-16 sm:py-24 border-t border-white/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-semibold">Catálogo completo · 60 ml</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+            Elegí tus <span class="text-gold-gradient italic">aromas favoritos</span>
+          </h2>
+          <p class="text-stone-400 text-sm sm:text-base">
+            Tocá <strong class="text-stone-200">"Elegir"</strong> en los perfumes que querés sumar. Llevando 2 unidades se aplica automáticamente la promo <span class="text-gold-light font-semibold">2x $36.000 + Envío Gratis</span>.
+          </p>
+        </div>
+
+        <!-- Barra de filtros y buscador -->
+        <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-10 reveal">
+          <div id="categoryFilters" class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+            <button type="button" data-filter="Todos" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-gold text-obsidian border-gold">
+              Todos (14)
+            </button>
+            <button type="button" data-filter="Diseñador" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-all bg-white/[0.03] text-stone-300 border-white/15 hover:border-gold/50 hover:text-gold-light">
+              Diseñador
+            </button>
+            <button type="button" data-filter="Nicho" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-all bg-white/[0.03] text-stone-300 border-white/15 hover:border-gold/50 hover:text-gold-light">
+              Nicho
+            </button>
+            <button type="button" data-filter="Árabe" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-all bg-white/[0.03] text-stone-300 border-white/15 hover:border-gold/50 hover:text-gold-light">
+              Árabe
+            </button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <svg class="w-4 h-4 text-gold/80 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 20l-3.5-3.5"/>
+            </svg>
+            <input id="catalogSearch" type="search" placeholder="Buscar aroma o nota..." class="w-full rounded-full bg-black/50 border border-white/15 pl-10 pr-4 py-2.5 text-sm text-white placeholder:text-stone-500 focus:outline-none focus:border-gold transition-colors" />
+          </div>
+        </div>
+
+        <!-- Grilla de los 14 aromas (renderizada por JS) -->
+        <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6"></div>
+
+        <!-- Estado vacío cuando no hay coincidencias -->
+        <div id="catalogEmpty" class="hidden text-center py-14 luxury-card rounded-2xl">
+          <p class="font-serif text-xl text-white mb-2">No encontramos ese aroma</p>
+          <p class="text-sm text-stone-400">Probá con otro nombre o cambiá el filtro de categoría.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE PRECIOS / OFERTAS -->
+    <section id="ofertas" class="py-16 sm:py-24 border-t border-white/5 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-semibold">Promociones exclusivas</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+            Elegí tu <span class="text-gold-gradient italic">oferta ideal</span>
+          </h2>
+          <p class="text-stone-400 text-sm sm:text-base">
+            Pedí directo por WhatsApp y te asesoramos para elegir las fragancias que mejor van con vos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          <!-- Opción 1: 1x $19.000 -->
+          <div class="luxury-card rounded-3xl p-8 sm:p-10 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex items-center justify-between mb-6">
+                <span class="text-xs uppercase tracking-[0.2em] text-stone-400 font-semibold">Opción 1</span>
+                <span class="px-3 py-1 rounded-full text-xs border border-white/15 text-stone-300">60 ml</span>
+              </div>
+
+              <h3 class="font-serif text-2xl font-bold text-white mb-2">1x Extracto de Perfume</h3>
+              <p class="text-stone-400 text-sm mb-6">Ideal para probar tu fragancia favorita (60 ml).</p>
+
+              <div class="flex items-baseline gap-2 mb-8">
+                <span class="font-serif text-5xl font-bold text-white">$19.000</span>
+                <span class="text-sm text-stone-400">ARS</span>
+              </div>
+
+              <ul class="space-y-3 text-sm text-stone-300 mb-8">
+                <li class="flex items-center gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  1 fragancia a elección (diseñador, nicho o árabe)
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Duración aproximada de 6 a 8 horas
+                </li>
+                <li class="flex items-center gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  Presentación premium de 60 ml en estuche
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="openPromoModal(1)" class="w-full py-4 rounded-full border border-gold/55 text-gold-light font-semibold text-sm sm:text-base hover:bg-gold hover:text-obsidian transition-all">
+              Pedir 1x por $19.000
+            </button>
+          </div>
+
+          <!-- Opción 2: 2x $36.000 + ENVÍO GRATIS (Destacada) -->
+          <div class="relative rounded-3xl p-[1.5px] bg-gradient-to-b from-gold-light via-gold to-gold-dark shadow-gold-glow reveal">
+            <!-- Badge superior -->
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 whitespace-nowrap">
+              <span class="px-4 py-1.5 rounded-full bg-gradient-to-r from-gold-light to-gold text-obsidian text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                ★ Más elegida · Envío gratis
+              </span>
+            </div>
+
+            <div class="h-full rounded-[22px] bg-[#121216] p-8 sm:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-6 pt-2">
+                  <span class="text-xs uppercase tracking-[0.2em] text-gold-light font-semibold">Opción 2</span>
+                  <span class="px-3 py-1 rounded-full text-xs bg-gold/15 border border-gold/40 text-gold-light font-semibold">Ahorrás $2.000</span>
+                </div>
+
+                <h3 class="font-serif text-2xl font-bold text-white mb-2">2x Extractos de Perfume</h3>
+                <p class="text-stone-300 text-sm mb-6">Llevá dos fragancias y ahorrá $2.000 + envío bonificado a todo el país.</p>
+
+                <div class="flex items-baseline gap-2 mb-2">
+                  <span class="font-serif text-5xl font-bold text-gold-gradient">$36.000</span>
+                  <span class="text-sm text-stone-400">ARS</span>
+                </div>
+                <p class="text-xs font-bold uppercase tracking-wider text-gold-light mb-7">
+                  + Envío gratis a todo el país
+                </p>
+
+                <ul class="space-y-3 text-sm text-stone-200 mb-8">
+                  <li class="flex items-center gap-3">
+                    <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <strong>2 fragancias a elección</strong> (podés combinar)
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    Envío bonificado sin cargo a todo el país
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    Asesoramiento personalizado por WhatsApp
+                  </li>
+                  <li class="flex items-center gap-3">
+                    <svg class="w-4 h-4 text-gold-light shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    Duración de 6 a 8 horas · Frascos de 60 ml
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" onclick="openPromoModal(2)" class="btn-gold w-full py-4 rounded-full font-bold text-sm sm:text-base shadow-gold-sm">
+                Pedir 2x + Envío Gratis
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN DE CONFIANZA -->
+    <section id="confianza" class="py-14 sm:py-20 border-t border-white/5 bg-black/30">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+          <div class="flex flex-col items-center reveal">
+            <div class="w-14 h-14 rounded-2xl border border-gold/40 bg-gold/10 flex items-center justify-center text-gold-light mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-semibold text-white mb-1">Compra segura</h3>
+            <p class="text-xs sm:text-sm text-stone-400 max-w-[220px]">Coordinás tu pedido y pago de forma clara y transparente.</p>
+          </div>
+
+          <div class="flex flex-col items-center reveal">
+            <div class="w-14 h-14 rounded-2xl border border-gold/40 bg-gold/10 flex items-center justify-center text-gold-light mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-semibold text-white mb-1">Atención personalizada</h3>
+            <p class="text-xs sm:text-sm text-stone-400 max-w-[220px]">Te ayudamos a elegir según tus notas y ocasión de uso.</p>
+          </div>
+
+          <div class="flex flex-col items-center reveal">
+            <div class="w-14 h-14 rounded-2xl border border-gold/40 bg-gold/10 flex items-center justify-center text-gold-light mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-semibold text-white mb-1">Envíos a todo el país</h3>
+            <p class="text-xs sm:text-sm text-stone-400 max-w-[220px]">Despachamos rápido y embalado protegido a tu domicilio o sucursal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN DE PREGUNTAS FRECUENTES (FAQ) -->
+    <section id="faq" class="py-16 sm:py-24 border-t border-white/5">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-semibold">Resolvé tus dudas</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-3">
+            Preguntas <span class="text-gold-gradient italic">frecuentes</span>
+          </h2>
+        </div>
+
+        <div class="space-y-4 reveal" id="faqList">
+          <!-- FAQ 1 -->
+          <div class="faq-item luxury-card rounded-2xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-white/[0.02] transition-colors">
+              <span class="font-medium text-white text-sm sm:text-base">¿Cuánto dura el perfume en la piel?</span>
+              <span class="faq-icon text-gold-light text-2xl font-light leading-none shrink-0">+</span>
+            </button>
+            <div class="faq-content px-6">
+              <p class="pb-5 text-sm text-stone-400 leading-relaxed">
+                Son extractos de perfume de alta fijación con muy buena proyección y una duración aproximada de <strong class="text-stone-200">6 a 8 horas</strong> (puede variar según el tipo de piel, el clima y la fragancia elegida). En ropa suele perdurar aún más.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item luxury-card rounded-2xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-white/[0.02] transition-colors">
+              <span class="font-medium text-white text-sm sm:text-base">¿Cómo funcionan los envíos?</span>
+              <span class="faq-icon text-gold-light text-2xl font-light leading-none shrink-0">+</span>
+            </button>
+            <div class="faq-content px-6">
+              <p class="pb-5 text-sm text-stone-400 leading-relaxed">
+                Hacemos envíos a todo el país con embalaje reforzado para que tus frascos lleguen impecables. Llevando la promo <strong class="text-gold-light">2x $36.000 tenés envío gratis</strong> a todo el país.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item luxury-card rounded-2xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-white/[0.02] transition-colors">
+              <span class="font-medium text-white text-sm sm:text-base">¿Cómo elijo mi fragancia?</span>
+              <span class="faq-icon text-gold-light text-2xl font-light leading-none shrink-0">+</span>
+            </button>
+            <div class="faq-content px-6">
+              <p class="pb-5 text-sm text-stone-400 leading-relaxed">
+                Escribinos por WhatsApp y te pasamos el catálogo actualizado con opciones de diseñador, nicho y perfumería árabe (como nuestra línea inspirada en <strong class="text-stone-200">SCANDAL Masculino</strong>). Si no sabés cuál llevar, te recomendamos según tus gustos.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item luxury-card rounded-2xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-white/[0.02] transition-colors">
+              <span class="font-medium text-white text-sm sm:text-base">¿Qué medios de pago aceptan?</span>
+              <span class="faq-icon text-gold-light text-2xl font-light leading-none shrink-0">+</span>
+            </button>
+            <div class="faq-content px-6">
+              <p class="pb-5 text-sm text-stone-400 leading-relaxed">
+                Aceptamos transferencia bancaria, Mercado Pago y efectivo (según zona de entrega). Al confirmar tu pedido por WhatsApp te enviamos los datos para abonar de forma rápida y segura.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="border-t border-gold/20 bg-obsidian py-10 pb-28 sm:pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+      <div class="flex items-center gap-3">
+        <span class="w-8 h-8 rounded-lg bg-black border border-gold/40 flex items-center justify-center p-1.5 shrink-0">
+          <svg viewBox="0 0 100 100" class="w-full h-full" aria-hidden="true">
+            <polygon points="50,4 92,27 92,73 50,96 8,73 8,27" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="miter"/>
+            <path d="M31 66 V34 L69 66 V34" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </span>
+        <div>
+          <span class="font-serif text-lg tracking-wider text-gold-gradient font-semibold">NIVUX</span>
+          <p class="text-xs text-stone-400 mt-0.5">Extractos de Perfume de Alta Fijación (60 ml) · Pedidos: @nacholh_ · Envíos a toda Argentina</p>
+        </div>
+      </div>
+      <p class="text-xs text-stone-500">
+        © <span id="currentYear"></span> Nivux. Todos los derechos reservados. Fragancias inspiradas; no afiliadas a marcas originales.
+      </p>
+    </div>
+  </footer>
+
+  <!-- BARRA FLOTANTE DE COMBO / CARRITO -->
+  <div id="comboBar" class="fixed bottom-4 left-4 right-20 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 z-40 hidden">
+    <div class="luxury-card rounded-2xl sm:rounded-full px-4 sm:px-6 py-3 shadow-gold-glow border border-gold/55 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3 sm:gap-6 bg-[#111115]/95">
+      <div class="flex items-center gap-3 min-w-0">
+        <span id="comboCount" class="w-8 h-8 rounded-full bg-gold text-obsidian text-xs font-extrabold flex items-center justify-center shrink-0">0</span>
+        <div class="leading-tight truncate">
+          <p id="comboLabel" class="text-xs font-semibold text-white truncate">Tu selección</p>
+          <p id="comboPrice" class="text-[11px] text-gold-light font-medium">$19.000</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" onclick="clearCombo()" class="px-3 py-2 rounded-full text-xs text-stone-400 hover:text-white border border-white/10 hover:border-white/30 transition-colors">
+          Limpiar
+        </button>
+        <button type="button" onclick="openComboCheckout()" class="btn-gold px-4 sm:px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap">
+          Pedir por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <button type="button" onclick="openOrderModal('Consulta rápida por WhatsApp', 'Hola! Vi la página de los Extractos de Perfume 60 ml y quiero más info.')" aria-label="Pedir por WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-[0_8px_28px_rgba(37,211,102,0.45)] flex items-center justify-center hover:scale-105 active:scale-95 transition-transform">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.67-1.42 1.28-1.95 1.36-.5.08-1.13.11-1.82-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.1 1-2.39.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.65.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.27 2.3 1.41.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.21.55.33.07.12.07.69-.17 1.36z"/>
+    </svg>
+  </button>
+
+  <!-- MODAL INTERACTIVO DE PEDIDO RÁPIDO -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl luxury-card p-6 sm:p-8 shadow-gold-glow border border-gold/40">
+      <button type="button" onclick="closeOrderModal()" aria-label="Cerrar ventana" class="absolute top-4 right-4 w-9 h-9 rounded-full border border-white/15 flex items-center justify-center text-stone-300 hover:text-white hover:border-gold/60 transition-colors">
+        ✕
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.2em] text-gold-light font-semibold">Pedido rápido</span>
+      <h3 id="modalTitle" class="font-serif text-2xl font-bold text-white mt-1 mb-5">Promo 2x $36.000</h3>
+
+      <form id="orderForm" class="space-y-4">
+        <div>
+          <label for="customerName" class="block text-xs text-stone-300 mb-1.5">Tu nombre</label>
+          <input id="customerName" type="text" required placeholder="Ej: Lucas" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-stone-500 focus:outline-none focus:border-gold" />
+        </div>
+        <div id="fragranceSelectorsContainer" class="space-y-3">
+          <div>
+            <label for="customerFragrance" class="block text-xs text-stone-300 mb-1.5">Fragancia/s de interés</label>
+            <input id="customerFragrance" type="text" value="Inspirado en SCANDAL Masculino (60 ml)" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-stone-500 focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+        <div>
+          <label for="customerCity" class="block text-xs text-stone-300 mb-1.5">Tu ciudad / localidad (opcional)</label>
+          <input id="customerCity" type="text" placeholder="Ej: Caseros, Buenos Aires" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-stone-500 focus:outline-none focus:border-gold" />
+        </div>
+        <button type="submit" class="btn-gold w-full py-3.5 rounded-full font-bold text-sm tracking-wide shadow-gold-sm mt-2">
+          Enviar pedido por WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '5491128396149';
+    let currentPromoMessage = '';
+
+    // Catálogo completo de 14 aromas con rutas exactas a la carpeta Extractos/
+    const PERFUMES = [
+      { id: 'scandal', name: 'Scandal', brand: 'Inspirado en JPG', category: 'Diseñador', notes: 'Miel, caramelo, haba tonka y salvia', image: 'Extractos/SCANDAL.jpeg', bottleColor: '#1d2740', liquidColor: '#d9a441', cap: 'crown', shape: 'square' },
+      { id: 'sauvage', name: 'Sauvage Dior', brand: 'Inspirado en Dior', category: 'Diseñador', notes: 'Bergamota, pimienta de Sichuan y ambroxan', image: 'Extractos/SAUVAGE DIOR.jpeg', bottleColor: '#0e1726', liquidColor: '#3b82f6', cap: 'round', shape: 'cylinder' },
+      { id: 'one-million', name: 'One Million', brand: 'Inspirado en Paco Rabanne', category: 'Diseñador', notes: 'Canela, cuero, ámbar y pomelo', image: 'Extractos/ONE MILLION.jpeg', bottleColor: '#8c6514', liquidColor: '#f3d169', cap: 'flat', shape: 'bar' },
+      { id: 'invictus', name: 'Invictus', brand: 'Inspirado en Paco Rabanne', category: 'Diseñador', notes: 'Notas marinas, laurel y madera de guayaco', image: 'Extractos/INVICTUS.jpeg', bottleColor: '#1e293b', liquidColor: '#7dd3fc', cap: 'trophy', shape: 'rounded' },
+      { id: 'carolina-herrera', name: 'Carolina Herrera', brand: 'Inspirado en CH Men', category: 'Diseñador', notes: 'Cuero, vainilla, azúcar y azafrán', image: 'Extractos/CAROLINA HERRERA.jpeg', bottleColor: '#271414', liquidColor: '#b45309', cap: 'round', shape: 'square' },
+      { id: 'valentino-bir', name: 'Valentino Born in Roma', brand: 'Inspirado en Valentino', category: 'Diseñador', notes: 'Salvia, vetiver ahumado y notas minerales', image: 'Extractos/VALENTINO.jpeg', bottleColor: '#1a1218', liquidColor: '#c084fc', cap: 'round', shape: 'studded' },
+      { id: 'khamrah-marron', name: 'Khamrah Marrón', brand: 'Inspirado en Lattafa', category: 'Árabe', notes: 'Canela, dátiles, praliné, vainilla y café', image: 'Extractos/KHAMRAH.jpeg', bottleColor: '#2d1a0f', liquidColor: '#d97706', cap: 'square', shape: 'crystal' },
+      { id: 'asad', name: 'Asad', brand: 'Inspirado en Lattafa', category: 'Árabe', notes: 'Pimienta negra, tabaco, café y vainilla', image: 'Extractos/ASAD.jpeg', bottleColor: '#111114', liquidColor: '#d4af37', cap: 'flat', shape: 'cylinder' },
+      { id: 'montale-paris', name: 'Montale Paris', brand: 'Inspirado en Montale', category: 'Nicho', notes: 'Oud intenso, rosa, almizcle y especias', image: '', bottleColor: '#2b1824', liquidColor: '#e11d48', cap: 'pin', shape: 'cylinder' },
+      { id: 'polo-blue', name: 'Polo Blue', brand: 'Inspirado en Ralph Lauren', category: 'Diseñador', notes: 'Pepino, melón, albahaca y gamuza', image: 'Extractos/POLO BLUE.jpeg', bottleColor: '#0c2340', liquidColor: '#38bdf8', cap: 'round', shape: 'square' },
+      { id: '212-vip', name: '212 VIP', brand: 'Inspirado en Carolina Herrera', category: 'Diseñador', notes: 'Vodka, maracuyá, menta y ámbar', image: 'Extractos/212 VIP.jpeg', bottleColor: '#1f1f23', liquidColor: '#cbd5e1', cap: 'flat', shape: 'bar' },
+      { id: 'erba-pura', name: 'Erba Pura', brand: 'Inspirado en Xerjoff', category: 'Nicho', notes: 'Frutas mediterráneas, vainilla y almizcle blanco', image: 'Extractos/ERBA PURA.jpeg', bottleColor: '#0f292e', liquidColor: '#2dd4bf', cap: 'crown', shape: 'crystal' },
+      { id: 'odyssey-black', name: 'Odyssey Homme Black', brand: 'Inspirado en Armaf', category: 'Árabe', notes: 'Vainilla, ámbar, especias orientales e iris', image: 'Extractos/ODYSSEY.jpeg', bottleColor: '#0a0a0c', liquidColor: '#eab308', cap: 'round', shape: 'rounded' },
+      { id: 'baccarat-540', name: 'Baccarat Rouge 540 Extrait', brand: 'Inspirado en MFK', category: 'Nicho', notes: 'Azafrán, almendra amarga, ámbar gris y cedro', image: 'Extractos/BACCARAT.jpeg', bottleColor: '#4c0519', liquidColor: '#f43f5e', cap: 'square', shape: 'crystal' }
+    ];
+
+    let activeCategory = 'Todos';
+    let searchQuery = '';
+    const selectedIds = new Set();
+
+    // Renderiza la foto real de Extractos/ con carga diferida y fallback SVG si falta algún archivo
+    function renderProductMedia(p) {
+      const capSvg = p.cap === 'crown'
+        ? `<path d="M48 34 L52 22 L60 30 L68 22 L72 34 Z" fill="#F3D169"/><rect x="47" y="34" width="26" height="6" rx="2" fill="#D4AF37"/>`
+        : p.cap === 'trophy'
+        ? `<rect x="44" y="26" width="32" height="12" rx="3" fill="#cbd5e1"/><path d="M40 42 C32 42 32 58 42 58" fill="none" stroke="#cbd5e1" stroke-width="4"/><path d="M80 42 C88 42 88 58 78 58" fill="none" stroke="#cbd5e1" stroke-width="4"/>`
+        : p.cap === 'pin'
+        ? `<rect x="52" y="22" width="16" height="18" rx="2" fill="#F3D169"/><circle cx="72" cy="30" r="3.5" fill="#D4AF37"/>`
+        : p.cap === 'square'
+        ? `<rect x="46" y="22" width="28" height="18" rx="2" fill="#D4AF37" stroke="#F3D169" stroke-width="1"/>`
+        : `<rect x="48" y="24" width="24" height="16" rx="3" fill="#18181b" stroke="#D4AF37" stroke-width="1"/>`;
+
+      const bodySvg = p.shape === 'cylinder'
+        ? `<rect x="34" y="42" width="52" height="86" rx="18" fill="${p.bottleColor}" stroke="#F3D169" stroke-opacity="0.55" stroke-width="1.5"/>`
+        : p.shape === 'bar'
+        ? `<rect x="32" y="44" width="56" height="84" rx="8" fill="${p.bottleColor}" stroke="#F3D169" stroke-opacity="0.7" stroke-width="1.8"/>`
+        : p.shape === 'crystal'
+        ? `<polygon points="34,46 86,46 92,62 92,120 82,128 38,128 28,120 28,62" fill="${p.bottleColor}" stroke="#F3D169" stroke-opacity="0.6" stroke-width="1.5"/>`
+        : `<rect x="28" y="44" width="64" height="84" rx="12" fill="${p.bottleColor}" stroke="#F3D169" stroke-opacity="0.55" stroke-width="1.5"/>`;
+
+      const labelShort = p.name.length > 12 ? p.name.slice(0, 11).toUpperCase() + '…' : p.name.toUpperCase();
+
+      const fallbackSvg = `
+        <svg viewBox="0 0 120 145" class="w-4/5 h-4/5" role="img" aria-label="Frasco inspirado en ${p.name}">
+          <ellipse cx="60" cy="134" rx="38" ry="6" fill="#000000" opacity="0.65"/>
+          ${capSvg}
+          ${bodySvg}
+          <rect x="37" y="66" width="46" height="50" rx="6" fill="${p.liquidColor}" fill-opacity="0.28"/>
+          <rect x="34" y="49" width="7" height="72" rx="3.5" fill="#ffffff" fill-opacity="0.2"/>
+          <rect x="38" y="72" width="44" height="28" rx="3" fill="#0a0a0c" fill-opacity="0.82" stroke="#D4AF37" stroke-width="0.9"/>
+          <text x="60" y="84" text-anchor="middle" fill="#F3D169" font-family="Inter, sans-serif" font-size="5.5" font-weight="700" letter-spacing="0.8">NIVUX</text>
+          <text x="60" y="94" text-anchor="middle" fill="#f5f5f4" font-family="Inter, sans-serif" font-size="5.2" font-weight="500" letter-spacing="0.4">${labelShort}</text>
+        </svg>
+      `;
+
+      if (!p.image) {
+        return `
+          <div class="relative w-full aspect-[4/4.2] rounded-xl overflow-hidden bg-[radial-gradient(circle_at_50%_40%,rgba(243,209,105,0.16),#0d0d11_72%)] border border-gold/25 flex items-center justify-center">
+            ${fallbackSvg}
+          </div>
+        `;
+      }
+
+      return `
+        <div class="relative w-full aspect-[4/4.2] rounded-xl overflow-hidden bg-[#0d0d11] border border-gold/25 flex items-center justify-center">
+          <img
+            src="${encodeURI(p.image)}"
+            alt="Extracto de Perfume inspirado en ${p.name}"
+            decoding="async"
+            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center bg-[radial-gradient(circle_at_50%_40%,rgba(243,209,105,0.16),#0d0d11_72%)]">
+            ${fallbackSvg}
+          </div>
+        </div>
+      `;
+    }
+
+    function calculateComboPrice(count) {
+      if (count === 0) return { total: 0, label: '0 seleccionados', shipping: false };
+      const pairs = Math.floor(count / 2);
+      const singles = count % 2;
+      const total = pairs * 36000 + singles * 19000;
+      const shipping = pairs >= 1;
+      const label = shipping
+        ? `${count} ${count === 1 ? 'aroma' : 'aromas'} · Promo 2x + Envío Gratis`
+        : `1 aroma · Sumá 1 más para Envío Gratis`;
+      return { total, label, shipping };
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalogGrid');
+      const empty = document.getElementById('catalogEmpty');
+
+      const filtered = PERFUMES.filter((p) => {
+        const matchCat = activeCategory === 'Todos' || p.category === activeCategory;
+        const q = searchQuery.toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.notes.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = filtered.map((p) => {
+        const isSelected = selectedIds.has(p.id);
+        return `
+          <article class="group luxury-card rounded-2xl p-5 flex flex-col justify-between transition-all ${isSelected ? 'border-gold-light shadow-gold-sm ring-1 ring-gold/40' : 'hover:border-gold/45'}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider border ${
+                  p.category === 'Nicho'
+                    ? 'border-rose-400/40 bg-rose-500/10 text-rose-200'
+                    : p.category === 'Árabe'
+                    ? 'border-amber-400/40 bg-amber-500/10 text-amber-200'
+                    : 'border-gold/35 bg-gold/10 text-gold-light'
+                }">${p.category}</span>
+                <span class="text-[11px] text-stone-400">60 ml</span>
+              </div>
+
+              <div class="mb-4">
+                ${renderProductMedia(p)}
+              </div>
+
+              <p class="text-[11px] text-stone-400 uppercase tracking-wider">${p.brand}</p>
+              <h3 class="font-serif text-lg font-bold text-white mt-0.5 mb-2 leading-snug">${p.name}</h3>
+              <p class="text-xs text-stone-400 leading-relaxed mb-4">${p.notes}</p>
+            </div>
+
+            <div class="pt-3 border-t border-white/5 flex items-center justify-between gap-3">
+              <div>
+                <span class="block text-[10px] text-stone-500">Individual</span>
+                <span class="font-serif text-base font-bold text-gold-gradient">$19.000</span>
+              </div>
+              <button type="button" onclick="togglePerfume('${p.id}')" class="px-4 py-2 rounded-full text-xs font-bold transition-all ${
+                isSelected
+                  ? 'bg-gold-light text-obsidian shadow-gold-sm'
+                  : 'border border-gold/55 text-gold-light hover:bg-gold hover:text-obsidian'
+              }">
+                ${isSelected ? '✓ Elegido' : 'Elegir'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function updateComboBar() {
+      const bar = document.getElementById('comboBar');
+      const countEl = document.getElementById('comboCount');
+      const labelEl = document.getElementById('comboLabel');
+      const priceEl = document.getElementById('comboPrice');
+      const count = selectedIds.size;
+
+      if (count === 0) {
+        bar.classList.add('hidden');
+        return;
+      }
+
+      const info = calculateComboPrice(count);
+      countEl.textContent = count;
+      labelEl.textContent = info.label;
+      priceEl.textContent = `Total: $${info.total.toLocaleString('es-AR')} ARS${info.shipping ? ' · ENVÍO GRATIS' : ''}`;
+      bar.classList.remove('hidden');
+    }
+
+    function togglePerfume(id) {
+      if (selectedIds.has(id)) {
+        selectedIds.delete(id);
+      } else {
+        selectedIds.add(id);
+      }
+      renderCatalog();
+      updateComboBar();
+    }
+
+    function clearCombo() {
+      selectedIds.clear();
+      renderCatalog();
+      updateComboBar();
+    }
+
+    function openComboCheckout() {
+      const names = PERFUMES.filter((p) => selectedIds.has(p.id)).map((p) => `${p.name} (${p.category})`);
+      const info = calculateComboPrice(names.length);
+      const listText = names.join(', ');
+      const title = names.length >= 2 ? `Tu combo (${names.length}x) · $${info.total.toLocaleString('es-AR')}` : `Tu pedido (1x) · $19.000`;
+      const msg = `Hola @nacholh_! Quiero pedir los siguientes Extractos de Perfume (60 ml):\n- ${names.join('\n- ')}\nTotal estimado: $${info.total.toLocaleString('es-AR')} ARS${info.shipping ? ' + ENVÍO GRATIS' : ''}.`;
+      document.getElementById('customerFragrance').value = listText;
+      openOrderModal(title, msg);
+    }
+
+    // Eventos de filtros por categoría
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach((b) => {
+          b.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-all bg-white/[0.03] text-stone-300 border-white/15 hover:border-gold/50 hover:text-gold-light';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all bg-gold text-obsidian border-gold';
+        renderCatalog();
+      });
+    });
+
+    // Evento de buscador en tiempo real
+    document.getElementById('catalogSearch').addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim();
+      renderCatalog();
+    });
+
+    // Render inicial del catálogo
+    renderCatalog();
+
+    // Año automático en footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Acordeón FAQ
+    document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+
+    // Animación reveal al hacer scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Funciones del modal de pedido
+    const orderModal = document.getElementById('orderModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const orderForm = document.getElementById('orderForm');
+    const fragranceSelectorsContainer = document.getElementById('fragranceSelectorsContainer');
+    let activePromoQty = 0; // 0 = libre/texto, 1 = 1 desplegable, 2 = 2 desplegables
+
+    function buildPerfumeOptions() {
+      return PERFUMES.map((p) => `<option value="${p.name} (${p.category})" class="bg-[#121216] text-white">${p.name} · ${p.category}</option>`).join('');
+    }
+
+    function openPromoModal(qty) {
+      activePromoQty = qty;
+      const optionsHtml = buildPerfumeOptions();
+
+      if (qty === 1) {
+        modalTitle.textContent = 'Promo 1x $19.000';
+        currentPromoMessage = 'Hola! Quiero pedir la promo 1x Extracto de Perfume (60 ml) por $19.000.';
+        fragranceSelectorsContainer.innerHTML = `
+          <div>
+            <label for="promoSelect1" class="block text-xs text-stone-300 mb-1.5">Elegí tu fragancia (1 de 1)</label>
+            <select id="promoSelect1" required class="w-full rounded-xl bg-black/70 border border-gold/45 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-light">
+              <option value="" disabled selected class="bg-[#121216] text-stone-400">Seleccioná un perfume...</option>
+              ${optionsHtml}
+            </select>
+          </div>
+        `;
+      } else {
+        modalTitle.textContent = 'Promo 2x $36.000 + Envío Gratis';
+        currentPromoMessage = 'Hola! Quiero aprovechar la promo MÁS ELEGIDA: 2x Extractos de Perfume (60 ml) por $36.000 + ENVÍO GRATIS.';
+        fragranceSelectorsContainer.innerHTML = `
+          <div>
+            <label for="promoSelect1" class="block text-xs text-stone-300 mb-1.5">Elegí tu 1° fragancia (1 de 2)</label>
+            <select id="promoSelect1" required class="w-full rounded-xl bg-black/70 border border-gold/45 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-light">
+              <option value="" disabled selected class="bg-[#121216] text-stone-400">Seleccioná el primer perfume...</option>
+              ${optionsHtml}
+            </select>
+          </div>
+          <div>
+            <label for="promoSelect2" class="block text-xs text-stone-300 mb-1.5">Elegí tu 2° fragancia (2 de 2)</label>
+            <select id="promoSelect2" required class="w-full rounded-xl bg-black/70 border border-gold/45 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-light">
+              <option value="" disabled selected class="bg-[#121216] text-stone-400">Seleccioná el segundo perfume...</option>
+              ${optionsHtml}
+            </select>
+          </div>
+        `;
+      }
+
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openOrderModal(title, message) {
+      activePromoQty = 0;
+      const existingInput = document.getElementById('customerFragrance');
+      const currentVal = existingInput ? existingInput.value : 'Inspirado en SCANDAL Masculino (60 ml)';
+      fragranceSelectorsContainer.innerHTML = `
+        <div>
+          <label for="customerFragrance" class="block text-xs text-stone-300 mb-1.5">Fragancia/s de interés</label>
+          <input id="customerFragrance" type="text" value="${currentVal}" class="w-full rounded-xl bg-black/50 border border-white/15 px-4 py-3 text-sm text-white placeholder:text-stone-500 focus:outline-none focus:border-gold" />
+        </div>
+      `;
+      modalTitle.textContent = title;
+      currentPromoMessage = message;
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Cerrar tocando afuera del modal
+    orderModal.addEventListener('click', (e) => {
+      if (e.target === orderModal) closeOrderModal();
+    });
+
+    // Cerrar con tecla Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !orderModal.classList.contains('hidden')) {
+        closeOrderModal();
+      }
+    });
+
+    // Armar mensaje y abrir WhatsApp
+    orderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const city = document.getElementById('customerCity').value.trim();
+      let fragrance = '';
+
+      if (activePromoQty === 1) {
+        fragrance = document.getElementById('promoSelect1').value;
+      } else if (activePromoQty === 2) {
+        const f1 = document.getElementById('promoSelect1').value;
+        const f2 = document.getElementById('promoSelect2').value;
+        fragrance = `${f1} y ${f2}`;
+      } else {
+        const input = document.getElementById('customerFragrance');
+        fragrance = input ? input.value.trim() : '';
+      }
+
+      let fullMessage = `${currentPromoMessage}\n`;
+      if (name) fullMessage += `Nombre: ${name}\n`;
+      if (fragrance) fullMessage += `Fragancia/s: ${fragrance}\n`;
+      if (city) fullMessage += `Envío a: ${city}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(fullMessage.trim())}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+      closeOrderModal();
+    });
+  </script>
+</body>
+</html>
